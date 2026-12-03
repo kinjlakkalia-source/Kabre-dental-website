@@ -1,0 +1,25 @@
+# Dependencies and local tool caches
+node_modules/
+.venv-playwright/
+.venv/
+.cache/
+.next/
+
+# Wrangler / environment
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Local backups and generated previews (kept off the repo)
+versions/
+previews/
